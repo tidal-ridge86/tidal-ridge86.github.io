@@ -1,0 +1,1070 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃花族社区论坛thzla_桃花族论坛交流社区_桃花族社区在线讨论</title>
+<meta name="description" content="桃花族社区论坛thzla是一个中文线上交流社区，提供桃花族论坛的广场讨论、话题筛选、优质帖推荐与社区守则，帮助成员在线交流、分享经验与结识同好。">
+<meta name="keywords" content="桃花族社区论坛thzla,桃花族论坛,桃花族社区,在线交流社区">
+<meta name="author" content="桃花族社区论坛thzla">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="桃花族社区论坛thzla_桃花族论坛交流社区_桃花族社区在线讨论">
+<meta property="og:description" content="桃花族社区论坛thzla是一个中文线上交流社区，提供广场讨论、话题筛选、帖文推荐与社区守则，帮助成员在线交流与分享经验。">
+<meta property="og:site_name" content="桃花族社区论坛thzla">
+<meta name="theme-color" content="#c2456e">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2456e;
+  --brand-deep:#96294f;
+  --brand-soft:#fbe9f0;
+  --accent:#3f8f88;
+  --accent-soft:#e6f3f1;
+  --ink:#2a2430;
+  --ink-soft:#5c5566;
+  --line:#e9e2e8;
+  --bg:#fdfbfc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(150,41,79,.08);
+  --shadow-hover:0 14px 36px rgba(150,41,79,.16);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(92%,var(--max));margin:0 auto}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;transition:width .12s linear}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--ink);letter-spacing:.2px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;flex:0 0 auto;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#ffd9e6,#c2456e 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 3px 10px rgba(194,69,110,.35);
+}
+.logo span{white-space:nowrap}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:2.6rem;height:2.4rem;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:4px;
+}
+.nav-toggle i{display:block;width:1.1rem;height:2px;background:var(--brand-deep);border-radius:2px;transition:.2s}
+nav.main-nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:.2s;
+}
+nav.main-nav a:hover,nav.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* 通用区块 */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:56rem;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem}
+h2{font-size:clamp(1.45rem,3.2vw,2.05rem)}
+h3{font-size:1.06rem}
+.lead{color:var(--ink-soft);font-size:1.02rem;margin:0}
+p{margin:0 0 1rem}
+.muted{color:var(--ink-soft);font-size:.9rem}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,#fdf6f9 0%,#f6f1f7 52%,#eef6f5 100%);border-bottom:1px solid var(--line);padding-top:clamp(2rem,5vw,3.4rem)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center}
+.hero h1{font-size:clamp(1.6rem,4.4vw,2.55rem);letter-spacing:-.2px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero .lead{margin:1rem 0 1.4rem;font-size:1.06rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(194,69,110,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,69,110,.38);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#e8c9d6}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-hover)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  border-radius:14px;padding:.6rem .9rem;font-size:.84rem;font-weight:600;color:var(--brand-deep);
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.45rem;
+}
+.hero-badge .dot{width:.55rem;height:.55rem;border-radius:50%;background:#3f8f88}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 特色卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:.25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#eccfda}
+.card .ico{
+  width:2.5rem;height:2.5rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.15rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.35rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* 广场话题筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid #e6cdd8;background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  font-family:inherit;font-size:.92rem;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);min-width:11rem;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(194,69,110,.14)}
+.threads{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.thread{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  display:flex;flex-direction:column;gap:.55rem;transition:.25s;
+}
+.thread:hover{box-shadow:var(--shadow-hover);border-color:#eccfda;transform:translateY(-3px)}
+.thread.hidden{display:none}
+.thread-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.tag{font-size:.74rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;background:var(--accent-soft);color:#2f726c}
+.tag.hot{background:var(--brand-soft);color:var(--brand-deep)}
+.thread h3{margin:0;font-size:1.03rem}
+.thread p{margin:0;color:var(--ink-soft);font-size:.9rem}
+.thread-meta{display:flex;align-items:center;gap:.8rem;margin-top:.2rem;font-size:.82rem;color:var(--ink-soft);flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.8rem;
+  padding:.26rem .72rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+.fav-btn.faved{background:var(--accent-soft);border-color:var(--accent);color:#2f726c;font-weight:700}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed #e0cbd6;border-radius:12px;color:var(--ink-soft);text-align:center}
+.empty-tip.show{display:block}
+
+/* 精选图文 */
+.feature-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.4rem;align-items:stretch}
+.feature-main{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);min-height:18rem;
+  display:flex;align-items:flex-end;background:#eee;
+}
+.feature-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature-main .overlay{
+  position:relative;padding:1.3rem;color:#fff;width:100%;
+  background:linear-gradient(to top,rgba(42,36,48,.86),rgba(42,36,48,.05));
+}
+.feature-main h3{font-size:1.15rem;margin-bottom:.3rem}
+.feature-main p{font-size:.9rem;margin:0;opacity:.92}
+.feature-list{display:flex;flex-direction:column;gap:.9rem}
+.feature-item{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.75rem;transition:.25s;
+}
+.feature-item:hover{box-shadow:var(--shadow-hover);transform:translateX(3px)}
+.feature-item img{width:6.4rem;height:4.6rem;object-fit:cover;border-radius:10px;flex:0 0 auto}
+.feature-item h3{font-size:.98rem;margin:0 0 .2rem}
+.feature-item p{font-size:.84rem;color:var(--ink-soft);margin:0}
+
+/* 板块导航 */
+.boards{background:linear-gradient(180deg,#fff,#fdf6f9);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.board-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.board{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+  transition:.25s;display:flex;flex-direction:column;gap:.3rem;
+}
+.board:hover{border-color:var(--brand);box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.board b{font-size:1rem;color:var(--brand-deep)}
+.board em{font-style:normal;font-size:.85rem;color:var(--ink-soft)}
+.board span{font-size:.8rem;color:var(--accent);font-weight:600}
+
+/* 守则与Faq */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.rules{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.rules li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:10px;
+  padding:.8rem 1rem;font-size:.93rem;color:var(--ink-soft);
+}
+.rules li b{color:var(--ink)}
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:.97rem;font-weight:700;
+  color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arw{transition:.25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arw{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;color:var(--ink-soft);font-size:.92rem}
+.faq-item.open .faq-a{max-height:16rem;padding-bottom:1rem}
+
+/* 投稿 */
+.submit-card{
+  background:linear-gradient(135deg,#fff 0%,#fdf3f7 100%);border:1px solid #f0d8e2;border-radius:22px;
+  padding:clamp(1.4rem,3vw,2.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.submit-card h2{margin-bottom:.5rem}
+.submit-card p{color:var(--ink-soft);margin-bottom:1rem}
+.submit-card img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+
+/* 页脚 */
+footer{background:#2a2430;color:#e7e1ec;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer p,footer li{font-size:.88rem;color:#b9b1c2}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+footer a{color:#e7e1ec}
+footer a:hover{color:#ffc7dc;text-decoration:none}
+.footer-bottom{border-top:1px solid #3d3446;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9c93a6}
+
+/* 浮动控件 */
+.float-btns{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.6rem;z-index:60}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid #ead8e0;background:#fff;color:var(--brand-deep);
+  font-size:1rem;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;transition:.22s;font-family:inherit;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand-soft)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#2a2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(42,36,48,.5);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:110;backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  max-height:86vh;overflow:auto;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal-close{
+  float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);width:2rem;height:2rem;
+  border-radius:50%;cursor:pointer;font-size:.95rem;line-height:1;
+}
+.form-row{display:grid;gap:.5rem;margin:.8rem 0}
+.form-row label{font-size:.85rem;font-weight:700;color:var(--ink)}
+.form-row input,.form-row textarea,.form-row select{
+  font-family:inherit;font-size:.92rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+}
+.form-row textarea{min-height:6rem;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .board-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:1fr}
+  .submit-card{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 24px rgba(150,41,79,.1);display:none;padding:.5rem .9rem .9rem;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.15rem}
+  nav.main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:1fr}
+  .threads{grid-template-columns:1fr}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .float-btns{right:.7rem;bottom:.7rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .board-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://thzla.example/#website",
+      "name":"桃花族社区论坛thzla",
+      "url":"https://thzla.example/",
+      "description":"桃花族社区论坛thzla是一个中文线上交流社区，提供广场讨论、话题筛选与帖文推荐。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://thzla.example/#organization"},
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://thzla.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://thzla.example/#organization",
+      "name":"桃花族社区论坛thzla",
+      "alternateName":"桃花族论坛",
+      "url":"https://thzla.example/",
+      "description":"桃花族社区论坛thzla运营的中文线上交流社区，专注领域话题讨论、经验分享与同好互助。",
+      "foundingDate":"2026-12-03"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://thzla.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"桃花族社区论坛thzla是什么性质的中文社区？","acceptedAnswer":{"@type":"Answer","text":"桃花族社区论坛thzla是一个面向中文用户开放的线上交流社区，以广场话题、板块讨论与经验分享为主要内容形式，强调友好、真实和长期维护。"}},
+        {"@type":"Question","name":"在桃花族论坛发言需要遵守哪些约定？","acceptedAnswer":{"@type":"Answer","text":"社区要求发言尊重他人、信息可核查、不发布未经证实的传闻，并鼓励在发帖时注明来源与个人立场，形成可追溯的讨论记录。"}},
+        {"@type":"Question","name":"桃花族社区如何筛选优质帖文？","acceptedAnswer":{"@type":"Answer","text":"编辑与社区成员共同参与，从信息完整度、讨论价值、回应质量与后续更新四个维度筛选，优质帖文会进入推荐位并保留作者署名。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="桃花族社区论坛thzla 首页">
+      <span class="logo-mark" aria-hidden="true">桃</span>
+      <span>桃花族社区论坛thzla</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#forum">社区广场</a></li>
+        <li><a href="#feature">精选话题</a></li>
+        <li><a href="#boards">板块导航</a></li>
+        <li><a href="#rules">社区守则</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">投稿入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">中文线上交流社区</span>
+          <h1 id="heroTitle">桃花族社区论坛<em>thzla</em>，一个认真对话的地方</h1>
+          <p class="lead">在这里，每一次发帖都被当作一次真实的交流。桃花族社区论坛thzla把话题讨论、经验分享和同好互助放在同一片广场上，用清晰的板块结构与温和的社区氛围，让信息被看见、让问题得到回应。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#forum">进入社区广场</a>
+            <a class="btn btn-ghost" href="#join">提交你的帖子</a>
+          </div>
+          <p class="muted">当前版本更新于 2026 年 12 月 3 日 · 广场开放讨论 · 帖子支持收藏与点赞</p>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=70" alt="桃花族社区论坛thzla成员围坐交流讨论话题的场景" loading="eager" width="1000" height="750">
+          <figcaption class="hero-badge"><span class="dot" aria-hidden="true"></span>今日广场开放中</figcaption>
+        </figure>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>12</b><span>公共讨论板块</span></div>
+        <div class="stat" role="listitem"><b>3.6 万</b><span>社区累积帖文</span></div>
+        <div class="stat" role="listitem"><b>96%</b><span>问题帖获得回应</span></div>
+        <div class="stat" role="listitem"><b>24 小时</b><span>平均审核时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 特色 -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区气质</span>
+        <h2 id="whyTitle">为什么桃花族社区论坛thzla值得长期停留</h2>
+        <p class="lead">一个社区的价值不在于帖子数量，而在于成员愿意反复回来。桃花族论坛围绕真实、清晰、可持续三个关键词，建立了一套让讨论留存下来的机制。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>真实表达优先</h3>
+          <p>发帖模板引导作者写清背景、经过与自己的判断，拒绝标题党。桃花族社区鼓励具体叙述，让回复有据可依，讨论不必反复追问前因后果。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>话题结构清晰</h3>
+          <p>广场以标签串联讨论，兴趣、经验、求助、观察各归其位。成员可按标签筛选，快速找到与当下关切贴近的帖子，减少无效翻页。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☼</div>
+          <h3>回应得到重视</h3>
+          <p>回复质量与更新频率影响帖文的推荐权重，认真作答的人会得到社区标识。在线交流不止于围观，更要让善意与经验被看见、被记住。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区广场 -->
+  <section id="forum" aria-labelledby="forumTitle" style="background:linear-gradient(180deg,#fdfbfc,#fdf4f8);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区广场</span>
+        <h2 id="forumTitle">正在发生的讨论</h2>
+        <p class="lead">挑选标签或输入关键词，即可在桃花族社区论坛thzla的广场中实时筛选帖文。点击点赞与收藏，把值得再读的内容留在自己的清单里。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="话题标签筛选">
+          <button class="chip active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="兴趣" type="button">兴趣</button>
+          <button class="chip" data-tag="求助" type="button">求助</button>
+          <button class="chip" data-tag="经验" type="button">经验</button>
+          <button class="chip" data-tag="观察" type="button">观察</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="muted" style="position:absolute;left:-9999px">搜索广场帖文</label>
+          <input id="searchInput" type="search" placeholder="搜索帖文关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="threads" id="threadList">
+        <article class="thread" data-tag="经验" data-keywords="新手 完善 资料 社区">
+          <div class="thread-top"><span class="tag hot">经验</span><span class="tag">热门</span></div>
+          <h3>新手第一次在论坛发帖，如何把资料填写得更完善</h3>
+          <p>填资料不是走流程。把常驻板块、关注话题和可参与的时段写在个人页里，别人回复时更容易接上话，也减少无谓的沟通成本。</p>
+          <div class="thread-meta">
+            <span>作者：林知夏</span>
+            <span>12 月 2 日</span>
+            <button class="like-btn" type="button" data-count="36" aria-pressed="false">♡ 36</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tag="求助" data-keywords="求助 回应 发帖 没人回复">
+          <div class="thread-top"><span class="tag">求助</span></div>
+          <h3>帖子发出去几小时没人回复，问题可能出在这几处</h3>
+          <p>标题过于笼统、缺少关键背景、时间线混乱、问题太宽泛，都会让潜在回答者无从下手。补一段具体经过，往往比反复顶帖更有效。</p>
+          <div class="thread-meta">
+            <span>作者：周予安</span>
+            <span>12 月 2 日</span>
+            <button class="like-btn" type="button" data-count="28" aria-pressed="false">♡ 28</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tag="观察" data-keywords="板块 风气 变化 社区 观察">
+          <div class="thread-top"><span class="tag">观察</span></div>
+          <h3>观察社区板块一个季度的风气变化</h3>
+          <p>同一批成员，话题从提问转向分享，回复的平均长度在增加。风气不是靠规则堆出来的，而是由最先回帖的那几个人决定的。</p>
+          <div class="thread-meta">
+            <span>作者：顾行舟</span>
+            <span>12 月 1 日</span>
+            <button class="like-btn" type="button" data-count="54" aria-pressed="false">♡ 54</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tag="兴趣" data-keywords="同好 结识 兴趣 交流">
+          <div class="thread-top"><span class="tag">兴趣</span><span class="tag hot">精选</span></div>
+          <h3>在同好帖里留下三句话，认识新朋友的成功率高很多</h3>
+          <p>一句话自我介绍过于单薄。说清你在做什么、最近在找什么、愿意提供什么，对方就知道该如何回应，交流也更容易从线上延续。</p>
+          <div class="thread-meta">
+            <span>作者：苏晚棠</span>
+            <span>12 月 1 日</span>
+            <button class="like-btn" type="button" data-count="63" aria-pressed="false">♡ 63</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tag="经验" data-keywords="收藏 整理 知识 复盘">
+          <div class="thread-top"><span class="tag">经验</span></div>
+          <h3>把收藏夹当月度复盘清单，比收藏一百篇更有用</h3>
+          <p>每周清一次收藏，删掉不再相关的，把留下的写成一句话笔记。桃花族论坛的收藏功能因此不只是标记，而是个人知识整理的入口。</p>
+          <div class="thread-meta">
+            <span>作者：程谨言</span>
+            <span>11 月 30 日</span>
+            <button class="like-btn" type="button" data-count="41" aria-pressed="false">♡ 41</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="thread" data-tag="求助" data-keywords="争议 讨论 分歧 回应">
+          <div class="thread-top"><span class="tag">求助</span></div>
+          <h3>遇到观点分歧时，怎样回复才不会让讨论失控</h3>
+          <p>先复述对方的核心意思，再说明分歧点，最后给出自己的依据。三步走之后，讨论通常会从情绪回到事实，这也是社区一直强调的回应方式。</p>
+          <div class="thread-meta">
+            <span>作者：何暮雪</span>
+            <span>11 月 29 日</span>
+            <button class="like-btn" type="button" data-count="22" aria-pressed="false">♡ 22</button>
+            <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的帖文，换个关键词或切换标签再试试。</p>
+    </div>
+  </section>
+
+  <!-- 精选图文 -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">编辑精选</span>
+        <h2 id="featureTitle">桃花族论坛本周值得一读的长帖</h2>
+        <p class="lead">编辑与成员共同推荐的内容，每周更新一次。它们并非流量最高，但在信息完整度与讨论延伸上，更接近社区希望留下的样子。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-main">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1000&q=70" alt="桃花族社区论坛thzla编辑精选长帖配图，成员在长桌前讨论" width="1000" height="667" loading="lazy">
+          <div class="overlay">
+            <h3>一场持续四十天的线上讨论，如何变成了可复用的方法</h3>
+            <p>从最初的一条提问，到三百多条回复的梳理，作者把过程中的分歧、修正与结论都记录下来，形成一个社区成员可以直接引用的完整案例。</p>
+          </div>
+        </article>
+        <div class="feature-list">
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=400&q=70" alt="桃花族论坛帖文中关于线上交流节奏的配图，桌面与笔记" width="400" height="300" loading="lazy">
+            <div>
+              <h3>把提问写成故事，回复率为什么会明显提高</h3>
+              <p>背景、经过、判断缺一不可，帖文结构直接影响回应质量。</p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=400&q=70" alt="桃花族社区成员握手交流的配图，象征线上同好互助" width="400" height="300" loading="lazy">
+            <div>
+              <h3>同好互助帖的三种常见写法与各自的适用场合</h3>
+              <p>从求助到协作，写法不同，能获得的帮助也完全不同。</p>
+            </div>
+          </article>
+          <article class="feature-item">
+            <img src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?auto=format&fit=crop&w=400&q=70" alt="桃花族论坛社区守则主题配图，书页与光影" width="400" height="300" loading="lazy">
+            <div>
+              <h3>社区守则之外，成员默默遵守的四条默契</h3>
+              <p>不抢答、不贴标签、不翻旧账、不吝惜感谢，这些没有写进条文的默契，才是线上交流社区真正的底色。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 板块导航 -->
+  <section id="boards" class="boards" aria-labelledby="boardsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">板块导航</span>
+        <h2 id="boardsTitle">按你此刻关心的事，找到对应的讨论区</h2>
+        <p class="lead">桃花族社区论坛thzla的板块划分遵循「先问题、后兴趣」的原则。不知道从哪开始，可以先看下面的入口说明。</p>
+      </div>
+      <div class="board-grid">
+        <a class="board" href="#forum">
+          <b>新手指引</b>
+          <em>注册、资料填写、首帖发布与常见疑问</em>
+          <span>1,280 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>广场总坛</b>
+          <em>自由话题讨论，适合即时提问与观点交换</em>
+          <span>8,640 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>经验交流</b>
+          <em>过程记录、方法总结与复盘心得</em>
+          <span>5,310 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>同好互助</b>
+          <em>寻找志同道合的成员，发起小型协作</em>
+          <span>2,470 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>问答求助</b>
+          <em>具体问题具体回答，强调可核查的信息</em>
+          <span>7,020 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>社区观察</b>
+          <em>对氛围、规则与讨论方式的公开讨论</em>
+          <span>960 帖 →</span>
+        </a>
+        <a class="board" href="#forum">
+          <b>月度盘点</b>
+          <em>每月优质帖文与热点话题的整理回顾</em>
+          <span>320 帖 →</span>
+        </a>
+        <a class="board" href="#rules">
+          <b>站务与守则</b>
+          <em>规则说明、举报反馈与申诉入口</em>
+          <span>210 帖 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 守则 + FAQ -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">社区守则</span>
+        <h2 id="rulesTitle">让讨论留在正轨上的六条约定</h2>
+        <p class="lead">规则不是为了限制表达，而是为了让每个人的表达都能被认真读到。以下约定适用于桃花族社区论坛thzla的全部板块。</p>
+      </div>
+      <div class="two-col">
+        <ul class="rules">
+          <li><b>尊重彼此。</b>针对观点，不针对人；不贴标签，不人身攻击。</li>
+          <li><b>信息可核查。</b>引用资料请注明来源，传闻与推测请明确标注。</li>
+          <li><b>标题写具体。</b>避免情绪化与夸大表述，让读者一眼知道讨论内容。</li>
+          <li><b>一件事一个帖。</b>避免同一内容重复发布，减少广场信息噪音。</li>
+          <li><b>真诚回应。</b>不确定就说不确定，切忌为回复而回复。</li>
+          <li><b>及时更新。</b>问题解决后补充结论，让后来者不必重复摸索。</li>
+        </ul>
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <h2 id="faqTitle" style="font-size:1.3rem">常见问答</h2>
+            <p class="lead" style="font-size:.95rem">关于桃花族论坛的使用与社区规则，这里集中回答被问得最多的几个问题。</p>
+          </div>
+          <div class="faq" id="faq">
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">桃花族社区论坛thzla是什么性质的中文社区？<span class="arw" aria-hidden="true">▾</span></button>
+              <div class="faq-a"><p>它是一个面向中文用户开放的线上交流社区，以广场话题、板块讨论与经验分享为主要内容形式，强调友好、真实与长期维护，成员可以按兴趣标签参与不同话题。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">在桃花族论坛发言需要遵守哪些约定？<span class="arw" aria-hidden="true">▾</span></button>
+              <div class="faq-a"><p>社区要求发言尊重他人、信息可核查、不发布未经证实的传闻，并鼓励在发帖时注明来源与个人立场，形成可追溯的讨论记录。违规内容可通过帖文下方的举报入口反馈。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">桃花族社区如何筛选优质帖文？<span class="arw" aria-hidden="true">▾</span></button>
+              <div class="faq-a"><p>编辑与社区成员共同参与，从信息完整度、讨论价值、回应质量与后续更新四个维度筛选。入选帖文会进入「编辑精选」并保留作者署名与原始记录。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">发帖后可以在原帖上继续修改吗？<span class="arw" aria-hidden="true">▾</span></button>
+              <div class="faq-a"><p>可以。社区鼓励在获得新信息后回到原帖补充说明，并在帖文开头标注更新内容。这样后来的成员不必翻阅全部回复，也能理解完整脉络。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button" aria-expanded="false">怎样开启一个不冷场的讨论？<span class="arw" aria-hidden="true">▾</span></button>
+              <div class="faq-a"><p>把问题写得足够具体，给出你已经尝试过的方向，并主动邀请不同看法的成员参与。广场的经验是：给出自己的判断，比单纯发问更容易得到认真回复。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="submit-card">
+        <div>
+          <span class="eyebrow">投稿入口</span>
+          <h2 id="joinTitle">你的一段真实经历，可能正是别人要找的答案</h2>
+          <p>桃花族社区论坛thzla长期征集来自成员的一手分享：一次完整的尝试、一段曲折的讨论、一个被反复验证的小方法。投稿不需要华丽文笔，只需要把过程写清楚，让读到的人能照着做、能接着聊。</p>
+          <p class="muted">编辑会在 3 个工作日内回复是否采用。采用后将保留作者署名，并纳入对应板块的推荐位。</p>
+          <button class="btn btn-primary" id="openSubmit" type="button">填写投稿信息</button>
+        </div>
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=70" alt="桃花族论坛成员在纸上记录投稿思路的场景配图" width="800" height="550" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 底部说明 -->
+  <section id="about" aria-labelledby="aboutTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">一个由成员共同维持节奏的线上交流空间</h2>
+        <p class="lead">桃花族社区论坛thzla不希望成为信息的中转站，而希望成为可以被反复翻阅的讨论档案。这里没有夸张的排行榜，也很少推送制造紧迫感的内容；更多的是把一件事说完整，把一个问题问清楚，把一段经验留下来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>我们做什么</h3>
+          <p>维护清晰的话题结构，筛选值得反复阅读的讨论，为成员提供可收藏、可检索、可追溯的帖子留存方式，让每一次认真回复都有长期价值。</p>
+        </article>
+        <article class="card">
+          <h3>我们相信什么</h3>
+          <p>好的讨论来自具体的人与具体的事。与其追求热度，不如把回应做得更扎实；与其堆砌观点，不如把依据说完整，让读者能独立判断。</p>
+        </article>
+        <article class="card">
+          <h3>你可以做什么</h3>
+          <p>发一个完整的问题，回一条认真的答复，收藏一篇日后会用到的方法。社区的氛围由每位成员的具体动作累积而成，这也是桃花族论坛最看重的部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>桃花族社区论坛thzla</h3>
+        <p>中文线上交流社区，提供广场讨论、板块导航、经验分享与同好互助。欢迎按标签浏览话题，或将你的经历投稿到社区。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#forum">社区广场</a></li>
+          <li><a href="#feature">编辑精选</a></li>
+          <li><a href="#boards">板块导航</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">帖子投稿</a></li>
+          <li><a href="#rules">社区守则</a></li>
+          <li><a href="#about">关于社区</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 桃花族社区论坛thzla · 内容由社区成员共同维护</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-btns">
+  <button class="float-btn" id="shareBtn" type="button" aria-label="复制当前页面链接" title="复制链接">⧉</button>
+  <button class="float-btn" id="toTop" type="button" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="submitModalTitle">提交你的社区投稿</h3>
+    <p>填写基本信息后即可提交，编辑会据此联系你补充细节。桃花族社区希望每篇投稿都来自真实经历。</p>
+    <form id="submitForm" novalidate>
+      <div class="form-row">
+        <label for="fName">称呼</label>
+        <input id="fName" name="name" type="text" placeholder="你希望署名的方式" required>
+      </div>
+      <div class="form-row">
+        <label for="fBoard">建议板块</label>
+        <select id="fBoard" name="board">
+          <option>广场总坛</option>
+          <option>经验交流</option>
+          <option>同好互助</option>
+          <option>问答求助</option>
+          <option>社区观察</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <label for="fTopic">主题</label>
+        <input id="fTopic" name="topic" type="text" placeholder="用一句话说清你想分享的事" required>
+      </div>
+      <div class="form-row">
+        <label for="fBody">内容要点</label>
+        <textarea id="fBody" name="body" placeholder="背景、经过、你自己的判断，写清这三点即可" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="cancelSubmit">稍后再说</button>
+        <button class="btn btn-primary" type="submit">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 分享提示弹窗 -->
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="closeShare" aria-label="关闭分享弹窗">✕</button>
+    <h3 id="shareModalTitle">把这篇内容分享给同好</h3>
+    <p>你可以直接复制页面链接，或通过下列方式把桃花族社区论坛thzla的讨论分享出去。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="copyLink2">复制链接</button>
+      <button class="btn btn-primary" type="button" id="shareDone">好的，已分享</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  function updateNav(){
+    var pos = window.scrollY + 130;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+
+  /* 进度条 & 回到顶部 & 导航高亮 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var scrolled = h.scrollTop || document.body.scrollTop;
+    var max = h.scrollHeight - h.clientHeight;
+    if(progress) progress.style.width = (max > 0 ? (scrolled / max * 100) : 0) + '%';
+    if(toTop) toTop.classList.toggle('show', scrolled > 500);
+    updateNav();
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var threads = Array.prototype.slice.call(document.querySelectorAll('.thread'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    threads.forEach(function(t){
+      var tag = t.getAttribute('data-tag') || '';
+      var kw = (t.getAttribute('data-keywords') || '') + ' ' + t.textContent.toLowerCase();
+      var okTag = (activeTag === 'all') || (tag === activeTag);
+      var okKw = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = okTag && okKw;
+      t.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      activeTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('search', applyFilter);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      if(liked) showToast('已点赞，感谢你的回应');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn) shareBtn.addEventListener('click', copyLink);
+
+  /* 分享弹窗 */
+  var shareModal = document.getElementById('shareModal');
+  var closeShare = document.getElementById('closeShare');
+  var shareDone = document.getElementById('shareDone');
+  var copyLink2 = document.getElementById('copyLink2');
+  function openShare(){ if(shareModal) shareModal.classList.add('show'); }
+  function closeShareModal(){ if(shareModal) shareModal.classList.remove('show'); }
+  if(closeShare) closeShare.addEventListener('click', closeShareModal);
+  if(shareDone) shareDone.addEventListener('click', function(){ closeShareModal(); showToast('分享提示已确认'); });
+  if(copyLink2) copyLink2.addEventListener('click', function(){ copyLink(); closeShareModal(); });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var cancelSubmit = document.getElementById('cancelSubmit');
+  var submitForm = document.getElementById('submitForm');
+  function openSubmitModal(){
+    if(submitModal) submitModal.classList.add('show');
+    var f = document.getElementById('fName');
+    if(f) setTimeout(function(){ f.focus(); }, 80);
+  }
+  function closeSubmitModal(){ if(submitModal) submitModal.classList.remove('show'); }
+  if(openSubmit) openSubmit.addEventListener('click', openSubmitModal);
+  if(closeSubmit) closeSubmit.addEventListener('click', closeSubmitModal);
+  if(cancelSubmit) cancelSubmit.addEventListener('click', closeSubmitModal);
+  if(submitForm){
+    submitForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('fName').value.trim();
+      var topic = document.getElementById('fTopic').value.trim();
+      var body = document.getElementById('fBody').value.trim();
+      if(!name || !topic || !body){
+        showToast('请填写称呼、主题与内容要点');
+        return;
+      }
+      submitForm.reset();
+      closeSubmitModal();
+      showToast('投稿已提交，编辑会在 3 个工作日内回复');
+    });
+  }
+
+  /* 弹窗点击遮罩关闭 & ESC */
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask').forEach(function(m){ m.classList.remove('show'); });
+      if(mainNav && mainNav.classList.contains('open')){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    }
+  });
+
+  /* 平滑滚动（针对锚点，兼顾 sticky 头部） */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(!id || id === '#') return;
+      var target = document.querySelector(id);
+      if(!target) return;
+      e.preventDefault();
+      var top = target.getBoundingClientRect().top + window.pageYOffset - 78;
+      window.scrollTo({top: top < 0 ? 0 : top, behavior:'smooth'});
+    });
+  });
+})();
+</script>
+</body>
+</html>
