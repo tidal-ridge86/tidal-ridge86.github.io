@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>淡蓝军同视频gtv_淡蓝军同视频高清播放_淡蓝影视观看指南</title>
+<meta name="description" content="淡蓝军同视频gtv专注高清流畅的军同题材内容，提供淡蓝军同视频在线播放、分类筛选、清晰度选择与片库更新资讯，打造稳定友好的观看体验。">
+<meta name="keywords" content="淡蓝军同视频,淡蓝军同视频gtv,淡蓝军同视频高清播放,淡蓝影视,军同题材视频">
+<meta name="author" content="淡蓝军同视频gtv">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="淡蓝军同视频gtv_淡蓝军同视频高清播放_淡蓝影视观看指南">
+<meta property="og:description" content="淡蓝军同视频gtv专注高清流畅的军同题材内容，提供在线播放、分类筛选与片库更新资讯，打造稳定友好的观看体验。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1e6fd9;
+  --brand-deep:#12408f;
+  --brand-soft:#e6f0ff;
+  --accent:#f0a93b;
+  --ink:#17222f;
+  --ink-2:#43556b;
+  --ink-3:#7a8ba0;
+  --line:#dde6f2;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(18,64,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--brand);}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:.5px;}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-deep);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:1rem;top:1rem;}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#eaf2ff;font-size:.82rem;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;justify-content:space-between;align-items:center;padding:.5rem 0;}
+.topbar span{opacity:.92;}
+
+/* 头部与导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.08rem;color:var(--brand-deep);letter-spacing:.5px;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#5fa8ff);
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(30,111,217,.35);
+}
+.nav-links{display:flex;gap:.2rem;align-items:center;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;transition:.22s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-links a[aria-current="true"]{background:var(--brand-soft);color:var(--brand-deep);}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .6rem;cursor:pointer;color:var(--brand-deep);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:currentColor;margin:4px 0;border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 88% -10%,rgba(94,168,255,.22),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:340px;
+  background:radial-gradient(closest-side,rgba(30,111,217,.10),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2rem,5vw,4rem) 0;
+}
+.badge{
+  display:inline-block;background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid #cfe0fb;
+}
+.hero h1{font-size:clamp(1.6rem,4.2vw,2.6rem);color:var(--ink);letter-spacing:-.5px;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{font-size:clamp(.98rem,1.7vw,1.08rem);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 8px 20px rgba(30,111,217,.30);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(30,111,217,.38);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft);}
+.hero-media{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:16/11;background:#dfe9f7;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;}
+.hero-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;
+  background:linear-gradient(180deg,transparent,rgba(9,26,58,.86));
+  color:#eaf2ff;font-size:.86rem;line-height:1.6;
+}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.stat-row div{min-width:96px;}
+.stat-row strong{display:block;font-size:1.35rem;color:var(--brand-deep);}
+.stat-row span{font-size:.82rem;color:var(--ink-3);}
+
+/* 通用区块 */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{max-width:64ch;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-alt{background:#fff;border-block:1px solid var(--line);}
+
+/* 筛选区 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.filter-chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.85rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.filter-chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  flex:1;min-width:170px;padding:.5rem .9rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;font-family:inherit;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3);}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(30,111,217,.14);}
+.filter-note{font-size:.84rem;color:var(--ink-3);margin-top:.4rem;}
+.no-result{display:none;padding:1.4rem;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-3);}
+.no-result.is-visible{display:block;}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6dbf7;}
+.card-thumb{position:relative;aspect-ratio:16/10;background:#e7effb;overflow:hidden;}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(9,26,58,.78);color:#fff;
+  font-size:.72rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;}
+.card-body p{font-size:.88rem;margin:0;color:var(--ink-2);}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.78rem;color:var(--ink-3);margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);}
+.card-actions{display:flex;gap:.5rem;margin-top:.4rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f4f8ff;border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .68rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft);}
+.icon-btn.is-liked{color:#d94a6b;border-color:#f4bccd;background:#fff1f5;}
+.icon-btn.is-saved{color:#b8791a;border-color:#f0d7a5;background:#fff8e9;}
+
+/* 特性区 */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.3rem 1.4rem;transition:.25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.feature h3{color:var(--brand-deep);}
+.feature p{font-size:.9rem;margin:0;}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+.split-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.step-list{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.85rem;}
+.step-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.93rem;color:var(--ink-2);}
+.step-num{
+  flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:var(--brand-soft);
+  color:var(--brand-deep);font-weight:700;font-size:.82rem;display:grid;place-items:center;
+}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand),#cfe0fb);}
+.timeline li{position:relative;padding:0 0 1.5rem 2.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:3px;top:.55rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:700;color:var(--brand);letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .3rem;font-size:1rem;}
+.timeline p{font-size:.9rem;margin:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:880px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  background:none;border:0;padding:1rem 1.2rem;text-align:left;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-size:1.2rem;transition:transform .25s;}
+.faq-item.is-open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;}
+
+/* 表单/提示 */
+.callout{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  color:#eaf2ff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+}
+.callout h2{color:#fff;}
+.callout p{color:#d5e5ff;margin:0;}
+.callout .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff;}
+.callout .btn-ghost:hover{background:#fff;color:var(--brand-deep);}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#17222f;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  display:grid;place-items:center;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* 页脚 */
+.site-footer{background:#0f1c2e;color:#a9bcd4;padding:2.8rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem;}
+.site-footer a{color:#a9bcd4;font-size:.88rem;}
+.site-footer a:hover{color:#6fb0ff;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer p{color:#8fa5bf;font-size:.88rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;
+}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .callout{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 1rem 1rem;box-shadow:0 12px 24px rgba(18,64,143,.10);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav-links.is-open{max-height:420px;}
+  .nav-links a{padding:.75rem .8rem;border-bottom:1px solid var(--line);border-radius:0;}
+  .search-box{margin-left:0;width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stat-row{gap:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>淡蓝军同视频gtv · 高清军同题材视频观看与片库更新</span>
+    <span>更新时间：2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="淡蓝军同视频gtv 首页">
+      <span class="logo-mark" aria-hidden="true">gtv</span>
+      淡蓝军同视频gtv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#library">片库</a></li>
+        <li><a href="#features">观看体验</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">军同题材 · 高清 · 稳定播放</span>
+        <h1>淡蓝军同视频gtv：<em>把军同题材内容播放得清楚、顺手</em></h1>
+        <p class="hero-lead">
+          淡蓝军同视频gtv 是一个围绕军同题材短视频与纪录向内容搭建的视频平台。我们把清晰度、缓冲速度与信息检索放在同等位置，
+          让每一段与制服、队列、营地生活有关的影像，都能在手机、平板与电视端获得一致的观看感受。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入淡蓝军同视频片库</a>
+          <a class="btn btn-ghost" href="#guide">查看播放设置指南</a>
+        </div>
+        <div class="stat-row">
+          <div><strong>18,600+</strong><span>收录军同题材短片</span></div>
+          <div><strong>4 级</strong><span>清晰度自适应</span></div>
+          <div><strong>9 类</strong><span>片库主题分类</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1597008305778-6bd3b6d6b7bb?auto=format&fit=crop&w=1000&q=70"
+             alt="晨光中的营区队列，淡蓝军同视频gtv 首页主视觉" loading="eager" width="1000" height="688">
+        <figcaption>首页主视觉：营区晨练队列。淡蓝军同视频gtv 采用分级加载，首屏仅加载必要资源，保证打开速度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Video Library</span>
+        <h2>淡蓝军同视频片库：按题材、清晰度与更新度筛选</h2>
+        <p>
+          片库以军同题材为主线，覆盖训练日常、装备演示、营地纪实、队列礼仪、户外拉练与人物访谈等方向。
+          你可以用下方的标签筛选，或直接输入影片名、编号、关键词检索，所有结果都在同一页面即时刷新，无需跳转。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片库筛选">
+        <button class="filter-chip is-active" data-filter="all">全部</button>
+        <button class="filter-chip" data-filter="训练">训练日常</button>
+        <button class="filter-chip" data-filter="装备">装备演示</button>
+        <button class="filter-chip" data-filter="营地">营地纪实</button>
+        <button class="filter-chip" data-filter="访谈">人物访谈</button>
+        <div class="search-box">
+          <label for="siteSearch" class="skip">搜索淡蓝军同视频内容</label>
+          <input id="siteSearch" type="search" placeholder="搜索片名、编号或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示全部 8 条推荐内容。</p>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="训练" data-title="破晓队列长镜头">
+          <div class="card-thumb">
+            <span class="tag">训练日常</span>
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=65"
+                 alt="清晨操场上整齐站姿的画面，破晓队列长镜头片头" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>破晓队列长镜头</h3>
+            <p>一条不间断的跟踪长镜头，记录营区队列从集合到整队完毕的完整过程。</p>
+            <div class="card-meta"><span>编号 GTV-1024</span><span>4K / 12 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">♥ 点赞 <b>128</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="装备" data-title="夜视器材演示">
+          <div class="card-thumb">
+            <span class="tag">装备演示</span>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=800&q=65"
+                 alt="夜间低照度环境下的设备使用演示画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>夜视器材演示</h3>
+            <p>低照度环境下的取景与参数调整演示，画面经过色彩校正以还原细节。</p>
+            <div class="card-meta"><span>编号 GTV-1088</span><span>1080P / 8 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">♥ 点赞 <b>96</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="营地" data-title="营地一日三餐">
+          <div class="card-thumb">
+            <span class="tag">营地纪实</span>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=65"
+                 alt="营地厨房准备餐食的纪实画面，营地一日三餐" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>营地一日三餐</h3>
+            <p>从备餐到分餐的时间线记录，呈现营地后勤如何支撑高强度日程。</p>
+            <div class="card-meta"><span>编号 GTV-1130</span><span>1080P / 15 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="74">♥ 点赞 <b>74</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="访谈" data-title="三年兵龄的复盘">
+          <div class="card-thumb">
+            <span class="tag">人物访谈</span>
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=65"
+                 alt="两人在室内对谈的人物访谈场景" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>三年兵龄的复盘</h3>
+            <p>一次不带提纲的长谈，聊聊作息、纪律与同伴关系如何在三年里发生变化。</p>
+            <div class="card-meta"><span>编号 GTV-1201</span><span>2K / 22 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="152">♥ 点赞 <b>152</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="训练" data-title="野外拉练路线解析">
+          <div class="card-thumb">
+            <span class="tag">训练日常</span>
+            <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=65"
+                 alt="山地徒步拉练路线上的行进队伍" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>野外拉练路线解析</h3>
+            <p>用路线图与实拍交替呈现的方式，讲解一段 26 公里拉练的节点安排与补给点。</p>
+            <div class="card-meta"><span>编号 GTV-1247</span><span>1080P / 18 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="88">♥ 点赞 <b>88</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="装备" data-title="通讯器材拆解讲解">
+          <div class="card-thumb">
+            <span class="tag">装备演示</span>
+            <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=800&q=65"
+                 alt="桌面上的通讯器材拆解零件与工具" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>通讯器材拆解讲解</h3>
+            <p>逐部件展示通讯设备结构与维护要点，适合对器材原理感兴趣的观众。</p>
+            <div class="card-meta"><span>编号 GTV-1290</span><span>4K / 11 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="61">♥ 点赞 <b>61</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="营地" data-title="雨夜哨位的六小时">
+          <div class="card-thumb">
+            <span class="tag">营地纪实</span>
+            <img src="https://images.unsplash.com/photo-1436262513933-a0b06755c784?auto=format&fit=crop&w=800&q=65"
+                 alt="雨夜灯下的营区哨位环境" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>雨夜哨位的六小时</h3>
+            <p>固定机位与手持镜头结合，记录一次雨夜值守中难以忽略的环境细节。</p>
+            <div class="card-meta"><span>编号 GTV-1312</span><span>1080P / 9 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="109">♥ 点赞 <b>109</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="访谈" data-title="教官视角的带训笔记">
+          <div class="card-thumb">
+            <span class="tag">人物访谈</span>
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=65"
+                 alt="教官接受采访并翻看带训笔记的画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>教官视角的带训笔记</h3>
+            <p>从带训者的角度谈节奏控制：什么时候该加量，什么时候该停下来解释。</p>
+            <div class="card-meta"><span>编号 GTV-1364</span><span>2K / 20 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="133">♥ 点赞 <b>133</b></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-result" id="noResult">没有匹配到相关淡蓝军同视频内容，试试更换关键词，比如「队列」「拉练」「访谈」。</p>
+    </div>
+  </section>
+
+  <section id="features" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Playback</span>
+        <h2>淡蓝军同视频gtv 的观看体验：清晰度、缓冲与检索都做成可选项</h2>
+        <p>
+          军同题材视频常见的痛点是素材年代跨度大、画质参差、片长不一。淡蓝军同视频gtv 在播放端做了三件事：
+          按带宽自适应清晰度、为长片做分段预载、为每段内容补齐可检索的结构化信息。
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>四档自适应清晰度</h3>
+          <p>从流畅、标清、1080P 到 4K，播放器根据实时带宽切换，避免在看队列细节时突然糊成一片，也不在弱网下反复卡顿。</p>
+        </div>
+        <div class="feature">
+          <h3>分段预载与断点续播</h3>
+          <p>长片按 30 秒分段预载，中途退出再回来可以接着上次的进度继续，淡蓝军同视频的观看记录会在本机保存。</p>
+        </div>
+        <div class="feature">
+          <h3>结构化片库检索</h3>
+          <p>每条视频都标注题材、编号、拍摄年份与画幅比例，方便按「营地纪实 + 1080P」这类组合条件快速缩小范围。</p>
+        </div>
+        <div class="feature">
+          <h3>低干扰播放界面</h3>
+          <p>控制条在无操作三秒后自动隐藏，只保留进度线与音量提示，适合在夜间或小屏幕上安静地看完一段完整的纪实内容。</p>
+        </div>
+        <div class="feature">
+          <h3>跨端一致的排版</h3>
+          <p>手机、平板与桌面采用同一套网格与字号比例，横竖屏切换后卡片不会错位，图片也不会溢出容器。</p>
+        </div>
+        <div class="feature">
+          <h3>字幕与画面同步校对</h3>
+          <p>对访谈类内容提供时间轴校对过的字幕文件，避免长句被截断或提前消失，阅读跟上语速。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">User Guide</span>
+        <h2>如何用好淡蓝军同视频gtv：三步完成一次顺畅观看</h2>
+        <p>
+          第一次打开淡蓝军同视频gtv 时，不需要注册也能浏览片库与试看片段。如果想保存进度与收藏列表，可以按下面的顺序设置，
+          整个过程不到一分钟。
+        </p>
+        <ul class="step-list">
+          <li><span class="step-num">1</span><div><strong>先选题材再看清晰度。</strong>先在片库顶部选择「训练日常」或「营地纪实」，把范围收窄后，再决定用 1080P 还是 4K 播放。</div></li>
+          <li><span class="step-num">2</span><div><strong>设置默认画质与音量。</strong>播放器右下角的设置面板里可以固定默认清晰度，避免每次切换片子都重新选择。</div></li>
+          <li><span class="step-num">3</span><div><strong>用收藏与点赞整理自己的清单。</strong>点过赞的内容会计入推荐权重，收藏过的视频会单独出现在片库顶部的筛选项里。</div></li>
+        </ul>
+        <p style="margin-top:1.2rem;font-size:.9rem;color:var(--ink-3)">
+          提示：弱网环境下建议手动锁定「标清」，画面切换次数减少，整体流畅度反而更高。
+        </p>
+      </div>
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=65"
+             alt="三人在平板与手机上查看淡蓝军同视频播放设置" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section id="news" class="section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>淡蓝军同视频片库更新动态</h2>
+        <p>片库保持每周两到三次的整理频率，下面按时间倒序记录近期的上新、修复与内容回填情况。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>「破晓队列长镜头」完成 4K 版本回填</h3>
+          <p>原先仅有 1080P 的版本补齐了 4K 源，同时修正了开头 12 秒的音画不同步问题，队列口令与画面现在完全对齐。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>新增「教官视角的带训笔记」等三条访谈内容</h3>
+          <p>访谈类目扩充到 6 条，全部配有时间轴校对过的字幕，检索关键词补充了「带训」「节奏控制」等词条。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>片库检索改为即时过滤，支持组合条件</h3>
+          <p>搜索框输入后不再需要回车确认，结果随输入刷新；标签与关键词可以叠加，筛选说明文字会同步提示当前结果数量。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-09">2026 年 11 月 9 日</time>
+          <h3>移动端导航折叠与无障碍优化</h3>
+          <p>窄屏下主导航改为可折叠面板，补充了焦点样式与跳转链接，键盘用户也能完整走完片库筛选流程。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>「雨夜哨位的六小时」画质修复</h3>
+          <p>对暗部噪点做了轻度处理，同时保留雨丝与灯光边缘细节，避免过度降噪带来的涂抹感。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于淡蓝军同视频gtv 的常见问题</h2>
+        <p>下面整理了观众最常提到的几个问题，点击标题可以展开查看详细说明。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">淡蓝军同视频需要注册才能观看吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。片库浏览与片段试看对所有人开放。注册主要用来同步播放进度、收藏列表与点赞记录，如果你只在单设备上使用，可以完全跳过注册步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一段视频在手机上会自动换清晰度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是自适应码率在起作用。播放器每几秒检测一次带宽与缓冲余量，余量不足时会临时降档以保证不卡顿。若你希望画面稳定，可以在设置面板中手动锁定单一清晰度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片库里的编号 GTV 前缀代表什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>GTV 是淡蓝军同视频gtv 的内部编目前缀，后面四位数字按收录顺序递增。编号可以用于搜索，也能帮助你在不同设备间快速定位同一条内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏的内容会出现在哪里？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击卡片上的收藏按钮后，按钮会变为已收藏状态并显示金色样式。已收藏的内容会集中显示在片库上方的筛选区，也可以配合题材标签一起筛选。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈播放卡顿或字幕错误？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在播放页面记录下视频编号与大致时间点，通过页脚的联系入口提交即可。技术团队通常在两个工作日内确认，并在更新动态里说明修复情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="callout">
+        <div>
+          <h2>把淡蓝军同视频gtv 加进你的观看清单</h2>
+          <p>收藏本页后，下次可以直接从片库筛选区继续上次看到的内容。我们会在每周更新动态里公布新收录的军同题材短片与画质修复记录。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;">
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          <button class="btn btn-primary" id="toFaq">查看常见问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>淡蓝军同视频gtv</h3>
+        <p>一个围绕军同题材短视频与纪实向内容搭建的观看平台，关注清晰度、缓冲速度与信息检索三件事，让每一步操作都可预期。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#library">军同视频片库</a></li>
+          <li><a href="#features">观看体验说明</a></li>
+          <li><a href="#guide">播放设置指南</a></li>
+          <li><a href="#news">片库更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容与服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#library">标签筛选入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li><a href="#guide">弱网播放建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 淡蓝军同视频gtv · 军同题材视频观看与片库更新</span>
+      <span>关键词：淡蓝军同视频、淡蓝军同视频gtv、军同题材高清播放</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"淡蓝军同视频gtv",
+      "url":"https://example.com/",
+      "description":"淡蓝军同视频gtv专注高清流畅的军同题材内容，提供在线播放、分类筛选与片库更新资讯。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"淡蓝军同视频gtv",
+      "url":"https://example.com/",
+      "logo":"https://example.com/logo.png",
+      "description":"军同题材视频观看平台，提供高清播放、片库检索与更新记录。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"淡蓝军同视频需要注册才能观看吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"不需要。片库浏览与片段试看对所有人开放，注册主要用于同步播放进度、收藏列表与点赞记录。"}
+        },
+        {
+          "@type":"Question",
+          "name":"为什么同一段视频在手机上会自动换清晰度？",
+          "acceptedAnswer":{"@type":"Answer","text":"自适应码率会按带宽与缓冲余量切换清晰度，缓冲不足时临时降档以避免卡顿，也可以在设置中手动锁定。"}
+        },
+        {
+          "@type":"Question",
+          "name":"片库里的编号 GTV 前缀代表什么？",
+          "acceptedAnswer":{"@type":"Answer","text":"GTV 是淡蓝军同视频gtv 的内部编目前缀，后四位数字按收录顺序递增，可用于搜索与定位内容。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('is-open', !open);
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navToggle.setAttribute('aria-expanded','false');
+      navLinks.classList.remove('is-open');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-show'); }, 2200);
+  }
+
+  /* 片库筛选 + 搜索即时过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('siteSearch');
+  var filterNote = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-title') + ' ' + card.textContent).toLowerCase();
+      var okCat = (activeCat === 'all') || (cat === activeCat);
+      var okKw = (kw === '') || text.indexOf(kw) !== -1;
+      var visible = okCat && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible){ shown++; }
+    });
+    noResult.classList.toggle('is-visible', shown === 0);
+    var label = activeCat === 'all' ? '全部' : activeCat;
+    filterNote.textContent = (kw ? '搜索「' + searchInput.value.trim() + '」，' : '')
+      + '当前筛选：' + label + '，共显示 ' + shown + ' 条淡蓝军同视频内容。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('is-liked');
+      var num = btn.querySelector('b');
+      num.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已为这段淡蓝军同视频点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在片库筛选区查看' : '已从收藏中移除');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded', String(isOpen));
+      a.style.maxHeight = isOpen ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 底部按钮跳转常见问题 */
+  document.getElementById('toFaq').addEventListener('click', function(){
+    document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮当前区块 */
+  var sections = ['library','features','guide','news','faq'].map(function(id){ return document.getElementById(id); });
+  var links = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          links.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + entry.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s){ io.observe(s); } });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
